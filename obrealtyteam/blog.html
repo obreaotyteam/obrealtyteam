@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA Real Estate Market Insights | The OB Realty Team Blog</title>
+  <meta name="description" content="GTA real estate market updates, buying guides, and investment insights from the OB Realty Team at Sutton Group Quantum Realty. Stay ahead of the Oakville, Mississauga, and Burlington markets." />
+  <link rel="canonical" href="https://www.obrealtyteam.com/blog.html" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--black:#0c0c0c;--gold:#c4973a;--gold-lt:#d9b05a;--gold-dk:#a87d28;--white:#ffffff;--off:#f9f7f4;--gray:#6b7280;--border:#e8e3db;--radius:10px}
+    html{scroll-behavior:smooth}
+    body{font-family:Georgia,'Times New Roman',serif;color:var(--black);background:var(--white);line-height:1.65}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    .container{max-width:1120px;margin:0 auto;padding:0 28px}
+    a{color:var(--gold-dk)}
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(12,12,12,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .nav-wrap{display:flex;align-items:center;justify-content:space-between;height:70px;padding:0 28px;max-width:1120px;margin:0 auto}
+    .nav-logo{display:flex;flex-direction:column;text-decoration:none}
+    .nav-logo svg{height:36px;width:auto}
+    .nav-brokerage{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.63rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-top:2px}
+    .nav-links{display:flex;gap:28px;list-style:none}
+    .nav-links a{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.8rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:rgba(255,255,255,.6);text-decoration:none;transition:color .15s}
+    .nav-links a:hover,.nav-links a.active{color:var(--gold)}
+    .nav-cta{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.8rem;font-weight:600;padding:9px 20px;background:var(--gold);color:var(--black);border-radius:4px;text-decoration:none}
+    @media(max-width:768px){.nav-links{display:none}}
+    .page-hero{padding:130px 0 60px;background:var(--black)}
+    .eyebrow{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:block}
+    .page-hero h1{font-size:clamp(2rem,4vw,3rem);color:var(--white);line-height:1.15;margin-bottom:16px}
+    .page-hero p{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:1rem;color:rgba(255,255,255,.55);max-width:560px;line-height:1.75}
+    .blog-grid{padding:72px 0 100px}
+    .posts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+    @media(max-width:900px){.posts-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:580px){.posts-grid{grid-template-columns:1fr}}
+    .post-card{border:1.5px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:border-color .2s,transform .2s;display:flex;flex-direction:column}
+    .post-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+    .post-card-top{background:var(--black);padding:28px 24px 20px}
+    .post-tag{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:block}
+    .post-card h2{font-size:1.1rem;color:var(--white);line-height:1.35;margin-bottom:0}
+    .post-card-body{padding:20px 24px 24px;flex:1;display:flex;flex-direction:column}
+    .post-excerpt{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.87rem;color:var(--gray);line-height:1.65;flex:1}
+    .post-meta{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.75rem;color:#bbb;margin-top:16px;margin-bottom:12px}
+    .post-link{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.84rem;font-weight:600;color:var(--gold-dk);text-decoration:none;display:inline-flex;align-items:center;gap:5px;transition:gap .15s}
+    .post-link:hover{gap:9px}
+    .featured-post{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:border-color .2s}
+    .featured-post:hover{border-color:var(--gold)}
+    .featured-post .post-card-top{padding:36px 32px;display:flex;flex-direction:column;justify-content:center}
+    .featured-post h2{font-size:1.4rem}
+    .featured-post .post-card-body{padding:36px 32px}
+    .featured-post .post-excerpt{font-size:.95rem}
+    @media(max-width:700px){.featured-post{grid-template-columns:1fr}}
+    .topics-section{background:var(--off);padding:60px 0;border-top:1px solid var(--border)}
+    .topics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+    @media(max-width:700px){.topics-grid{grid-template-columns:1fr 1fr}}
+    .topic-pill{background:var(--white);border:1.5px solid var(--border);border-radius:40px;padding:10px 18px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.83rem;font-weight:600;color:var(--black);text-align:center;transition:border-color .2s,background .2s}
+    .topic-pill:hover{border-color:var(--gold);background:rgba(196,151,58,.06)}
+    .cta-band{background:var(--gold);padding:64px 0}
+    .cta-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+    .cta-inner h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--black)}
+    .cta-inner p{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.95rem;color:rgba(12,12,12,.65);margin-top:6px}
+    .btn-black{display:inline-flex;align-items:center;padding:13px 28px;background:var(--black);color:var(--white);border-radius:4px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.88rem;font-weight:600;text-decoration:none;margin-right:10px}
+    .btn-gold{display:inline-flex;align-items:center;padding:13px 28px;background:var(--black);color:var(--white);border-radius:4px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.88rem;font-weight:600;text-decoration:none}
+    footer{background:var(--black);padding:48px 0 24px;border-top:1px solid rgba(255,255,255,.06)}
+    .footer-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap;margin-bottom:32px}
+    .footer-brand svg{height:38px;width:auto;margin-bottom:6px}
+    .footer-broker{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:10px}
+    .footer-brand p{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.82rem;color:rgba(255,255,255,.35);max-width:240px;line-height:1.6}
+    .footer-links h4{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:14px}
+    .footer-links ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+    .footer-links a{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.84rem;color:rgba(255,255,255,.45);text-decoration:none;transition:color .15s}
+    .footer-links a:hover{color:var(--gold)}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:20px}
+    .footer-bottom p{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.74rem;color:rgba(255,255,255,.25)}
+  </style>
+</head>
+<body>
+<nav><div class="nav-wrap"><a href="/" class="nav-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 56"><g stroke="#c4973a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><polyline points="4,30 28,6 52,30"/><line x1="15" y1="19" x2="15" y2="11"/><line x1="52" y1="30" x2="52" y2="54"/><line x1="19" y1="54" x2="19" y2="44"/><line x1="28" y1="54" x2="28" y2="28"/><line x1="37" y1="54" x2="37" y2="44"/></g><text x="70" y="18" font-family="Georgia,'Times New Roman',serif" font-size="10" font-weight="700" fill="white" letter-spacing="3">THE</text><line x1="70" y1="23" x2="210" y2="23" stroke="#c4973a" stroke-width="1.5"/><text x="70" y="42" font-family="Georgia,'Times New Roman',serif" font-size="21" font-weight="700" fill="white">O'BRIEN</text><line x1="70" y1="47" x2="210" y2="47" stroke="#c4973a" stroke-width="1.5"/><text x="70" y="55" font-family="Georgia,'Times New Roman',serif" font-size="10" font-weight="700" fill="white" letter-spacing="3">TEAM</text></svg><div class="nav-brokerage">Sutton Group Quantum Realty</div></a>
+<ul class="nav-links"><li><a href="/#services">Services</a></li><li><a href="/oakville.html">Oakville</a></li><li><a href="/mississauga.html">Mississauga</a></li><li><a href="/burlington.html">Burlington</a></li><li><a href="/blog.html" class="active">Market Blog</a></li><li><a href="/faq.html">FAQ</a></li></ul>
+<a href="/#contact" class="nav-cta sans">Free Evaluation</a></div></nav>
+
+<header class="page-hero"><div class="container">
+  <span class="eyebrow sans">GTA Real Estate Insights</span>
+  <h1>Market Updates &amp; Buyer Guides</h1>
+  <p class="sans">The OB Realty Team at Sutton Group Quantum Realty breaks down what's happening in the Oakville, Mississauga, Burlington, and broader GTA real estate market — clearly, honestly, and without the spin.</p>
+</div></header>
+
+<section class="blog-grid"><div class="container">
+  <span class="eyebrow sans">Latest Articles</span>
+  <div class="posts-grid">
+
+    <a href="/blog/gta-market-outlook-2026.html" class="featured-post" style="text-decoration:none;color:inherit;">
+      <div class="post-card-top">
+        <span class="post-tag sans">Market Outlook</span>
+        <h2>GTA Real Estate Market Outlook 2026: What Buyers and Sellers Need to Know</h2>
+      </div>
+      <div class="post-card-body">
+        <p class="post-excerpt sans">Interest rates, immigration targets, housing supply — all of it is shaping where GTA prices go next. The OB Realty Team breaks down the key forces at play in Oakville, Mississauga, Burlington, and the broader GTA market heading into 2026.</p>
+        <div class="post-meta sans">May 2026 · 6 min read</div>
+        <span class="post-link sans">Read the full outlook →</span>
+      </div>
+    </a>
+
+    <a href="/blog/first-time-buyer-guide-ontario.html" class="post-card" style="text-decoration:none;color:inherit;">
+      <div class="post-card-top">
+        <span class="post-tag sans">Buyer Guide</span>
+        <h2>First-Time Home Buyer Guide for Ontario: Everything You Need to Know</h2>
+      </div>
+      <div class="post-card-body">
+        <p class="post-excerpt sans">From mortgage pre-approval and the FHSA to making your first offer and closing — a complete, plain-English guide to buying your first home in Ontario, written by GTA Realtors who work with first-time buyers every day.</p>
+        <div class="post-meta sans">April 2026 · 8 min read</div>
+        <span class="post-link sans">Read the guide →</span>
+      </div>
+    </a>
+
+    <a href="/blog/interest-rates-gta-real-estate.html" class="post-card" style="text-decoration:none;color:inherit;">
+      <div class="post-card-top">
+        <span class="post-tag sans">Interest Rates</span>
+        <h2>How Bank of Canada Rate Decisions Affect GTA Real Estate Buyers and Sellers</h2>
+      </div>
+      <div class="post-card-body">
+        <p class="post-excerpt sans">Every Bank of Canada rate announcement moves the GTA housing market. Here's exactly how rate cuts and hikes affect your purchasing power, your carrying costs, and the number of competing buyers you'll face.</p>
+        <div class="post-meta sans">March 2026 · 5 min read</div>
+        <span class="post-link sans">Read the article →</span>
+      </div>
+    </a>
+
+  </div>
+</div></section>
+
+<section class="topics-section"><div class="container">
+  <span class="eyebrow sans">Browse by Topic</span>
+  <h2 style="font-size:1.6rem;color:var(--black);margin-bottom:0">What Are You Looking For?</h2>
+  <div class="topics-grid">
+    <a href="/blog/gta-market-outlook-2026.html" class="topic-pill sans">GTA Market Outlook</a>
+    <a href="/blog/first-time-buyer-guide-ontario.html" class="topic-pill sans">First-Time Buyers</a>
+    <a href="/blog/interest-rates-gta-real-estate.html" class="topic-pill sans">Interest Rates</a>
+    <a href="/faq.html" class="topic-pill sans">Selling Tips</a>
+    <a href="/faq.html" class="topic-pill sans">Investment Strategy</a>
+    <a href="/oakville.html" class="topic-pill sans">Oakville Market</a>
+    <a href="/mississauga.html" class="topic-pill sans">Mississauga Market</a>
+    <a href="/burlington.html" class="topic-pill sans">Burlington Market</a>
+  </div>
+</div></section>
+
+<section class="cta-band"><div class="container cta-inner"><div><h2>Have a Question the Blog Didn't Answer?</h2><p class="sans">Talk to the OB Realty Team directly — call, email, or use the chat on our homepage.</p></div><div><a href="tel:+19058445000" class="btn-black sans">Call 905-844-5000</a><a href="/#contact" style="display:inline-flex;align-items:center;padding:13px 28px;border:1.5px solid var(--black);color:var(--black);border-radius:4px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.88rem;font-weight:600;text-decoration:none;">Free Evaluation</a></div></div></section>
+
+<footer><div class="container"><div class="footer-inner"><div class="footer-brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 56"><g stroke="#c4973a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><polyline points="4,30 28,6 52,30"/><line x1="15" y1="19" x2="15" y2="11"/><line x1="52" y1="30" x2="52" y2="54"/><line x1="19" y1="54" x2="19" y2="44"/><line x1="28" y1="54" x2="28" y2="28"/><line x1="37" y1="54" x2="37" y2="44"/></g><text x="70" y="18" font-family="Georgia,'Times New Roman',serif" font-size="10" font-weight="700" fill="white" letter-spacing="3">THE</text><line x1="70" y1="23" x2="210" y2="23" stroke="#c4973a" stroke-width="1.5"/><text x="70" y="42" font-family="Georgia,'Times New Roman',serif" font-size="21" font-weight="700" fill="white">O'BRIEN</text><line x1="70" y1="47" x2="210" y2="47" stroke="#c4973a" stroke-width="1.5"/><text x="70" y="55" font-family="Georgia,'Times New Roman',serif" font-size="10" font-weight="700" fill="white" letter-spacing="3">TEAM</text></svg><div class="footer-broker sans">Sutton Group Quantum Realty Inc.</div><p class="sans">GTA real estate insights from the OB Realty Team. 905-844-5000 · matthew@obrealtyteam.com</p></div>
+<div class="footer-links"><h4 class="sans">Articles</h4><ul><li><a href="/blog/gta-market-outlook-2026.html">GTA Market Outlook 2026</a></li><li><a href="/blog/first-time-buyer-guide-ontario.html">First-Time Buyer Guide</a></li><li><a href="/blog/interest-rates-gta-real-estate.html">Interest Rates & Real Estate</a></li></ul></div>
+<div class="footer-links"><h4 class="sans">More</h4><ul><li><a href="/">Home</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/oakville.html">Oakville</a></li><li><a href="/mississauga.html">Mississauga</a></li><li><a href="/burlington.html">Burlington</a></li></ul></div></div>
+<div class="footer-bottom"><p class="sans">&copy; 2026 The OB Realty Team · Sutton Group Quantum Realty Inc. · Licensed Realtors in Ontario, Canada</p></div></div></footer>
+</body></html>
